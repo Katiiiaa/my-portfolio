@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио Екатерины — студентки Astana IT College.">
+  <title>Екатерина — IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="skills.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Главная">EK<span>.</span></a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#about" data-i18n="navAbout">Обо мне</a>
+      <a href="#skills" data-i18n="navSkills">Навыки</a>
+      <a href="#projects" data-i18n="navProjects">Проекты</a>
+    </nav>
+    <button class="language" type="button" aria-label="Тілді ауыстыру"><span>RU</span><b>/</b><span class="muted">ҚАЗ</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">PORTFOLIO · 2026</p>
+        <h1 data-i18n-html="heroTitle">Екатерина<br><em>будущий</em> IT-специалист</h1>
+        <p class="hero-text" data-i18n="heroText">Студентка Astana IT College. Осваиваю разработку, базы данных и создание удобных пользовательских интерфейсов.</p>
+        <a class="button" href="#projects" data-i18n="heroCta">Смотреть проекты</a>
+      </div>
+      <div class="hero-panel" aria-label="Краткая информация">
+        <div class="monogram">EK</div>
+        <div class="rule"></div>
+        <dl>
+          <div><dt data-i18n="labelRole">НАПРАВЛЕНИЕ</dt><dd data-i18n="role">Начинающий разработчик</dd></div>
+          <div><dt data-i18n="labelLocation">ГОРОД</dt><dd>Astana, Kazakhstan</dd></div>
+          <div><dt data-i18n="labelAge">ВОЗРАСТ</dt><dd data-i18n="age">19 лет</dd></div>
+        </dl>
+        <div class="panel-index">01 / 03</div>
+      </div>
+    </section>
+
+    <section id="about" class="section intro-grid">
+      <p class="section-number">01</p>
+      <div>
+        <p class="eyebrow" data-i18n="aboutEyebrow">ОБО МНЕ</p>
+        <h2 data-i18n="aboutTitle">Создаю фундамент для карьеры в IT</h2>
+      </div>
+      <div class="about-text">
+        <p data-i18n="aboutText">Меня зовут Екатерина, мне 19 лет. Я учусь в Astana IT College и развиваюсь в направлении программирования. Для меня важно понимать логику продукта: от работы с данными до понятного интерфейса.</p>
+        <p data-i18n="aboutNote">Ищу возможности учиться у сильной команды, применять знания на практике и расти вместе с продуктом.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-head">
+        <div><p class="section-number">02</p><p class="eyebrow" data-i18n="skillsEyebrow">НАВЫКИ И РАЗВИТИЕ</p></div>
+        <p class="section-caption" data-i18n="skillsCaption">Текущие компетенции и направления профессионального роста.</p>
+      </div>
+      <div class="competency-grid">
+        <article class="competency"><span class="tag">WEB DEVELOPMENT</span><h3 data-i18n="c1title">Веб-разработка</h3><p data-i18n="c1text">Изучаю основы HTML, CSS, JavaScript, а также Git и GitHub.</p><div class="focus"><b data-i18n="focus">Фокус развития</b><span data-i18n="c1focus">Системно закреплять знания на курсах и в колледже.</span></div></article>
+        <article class="competency"><span class="tag">TOOLS</span><h3 data-i18n="c2title">Инструменты и фреймворки</h3><p data-i18n="c2text">Начала самостоятельное знакомство с React, Flutter и Unity.</p><div class="focus"><b data-i18n="focus">Фокус развития</b><span data-i18n="c2focus">Продолжать самостоятельное изучение.</span></div></article>
+        <article class="competency"><span class="tag">COMMUNICATION</span><h3 data-i18n="c3title">Взаимодействие</h3><p data-i18n="c3text">Развиваю навыки работы в команде и использую английский язык в обучении.</p><div class="focus"><b data-i18n="focus">Фокус развития</b><span data-i18n="c3focus">Больше командной практики и самостоятельного изучения.</span></div></article>
+        <article class="competency"><span class="tag">WORKFLOW</span><h3 data-i18n="c4title">Организация работы</h3><p data-i18n="c4text">Развиваю тайм-менеджмент для более системной работы над задачами.</p><div class="focus"><b data-i18n="focus">Фокус развития</b><span data-i18n="c4focus">Освоить подходы к планированию на курсах.</span></div></article>
+        <article class="competency competency-wide"><span class="tag">AI LITERACY</span><h3 data-i18n="c5title">AI-грамотность</h3><p data-i18n="c5text">Осваиваю промпт-инжиниринг и практику проверки кода, созданного ИИ.</p><div class="focus"><b data-i18n="focus">Фокус развития</b><span data-i18n="c5focus">Курсы, самостоятельное изучение и больше практики проверки кода.</span></div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-head"><div><p class="section-number">03</p><p class="eyebrow" data-i18n="projectEyebrow">УЧЕБНЫЕ ПРОЕКТЫ</p></div><p class="section-caption" data-i18n="projectCaption">Практика на реальных задачах.</p></div>
+      <div class="projects-grid">
+        <article class="project featured"><div class="project-top"><span>01</span><span data-i18n="study">Учебный проект</span></div><h2 data-i18n="p1title">Образовательная веб-платформа</h2><p data-i18n="p1text">Платформа для организации учебных материалов для учащихся 1–4 классов. Реализованы управление ресурсами и взаимодействие с базой данных.</p><ul class="stack"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>HTML</li><li>CRUD</li></ul><div class="project-mark">EDU<br>01</div></article>
+        <article class="project"><div class="project-top"><span>02</span><span data-i18n="study">Учебный проект</span></div><h2 data-i18n="p2title">Калькулятор с графическим интерфейсом</h2><p data-i18n="p2text">Приложение с обработкой пользовательского ввода, графическим интерфейсом и обработкой ошибок при вычислениях.</p><ul class="stack"><li>Python</li><li>PyQt6</li><li>Qt Designer</li></ul><div class="calc-lines" aria-hidden="true"><span>7</span><span>8</span><span>9</span><span>+</span><span>4</span><span>5</span><span>6</span><span>−</span><span>1</span><span>2</span><span>3</span><span>×</span></div></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-head"><div><p class="section-number">04</p><p class="eyebrow" data-i18n="contactEyebrow">КОНТАКТЫ</p></div><p class="section-caption" data-i18n="contactCaption">Учебный проект · демонстрационные данные</p></div>
+      <div class="contact-layout">
+        <div class="contact-copy"><h2 data-i18n="contactTitle">Давайте обсудим идеи</h2><p data-i18n="contactText">Для связи в рамках учебного портфолио используйте демонстрационный адрес.</p><a class="demo-email" href="mailto:student@example.com">student@example.com</a><p class="demo-note" data-i18n="contactNote">Адрес указан только для макета и не является реальным контактом.</p></div>
+        <form class="contact-form" id="contactForm">
+          <label><span data-i18n="formName">Имя</span><input name="name" type="text" autocomplete="name" required></label>
+          <label><span data-i18n="formEmail">Электронная почта</span><input name="email" type="email" autocomplete="email" required></label>
+          <label><span data-i18n="formMessage">Сообщение</span><textarea name="message" rows="4" required></textarea></label>
+          <button class="form-button" type="submit" data-i18n="formSubmit">Отправить</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><span>© 2026 EK</span><span data-i18n="footer">Открыта к новым возможностям</span></footer>
+  <script src="app2.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
