@@ -20,3 +20,9 @@ HTML, CSS, JavaScript.
 [Открыть сайт](https://katiiiaa.github.io/my-portfolio/)
 
 проект создан в учебных целях.
+
+## Технологии
+
+- HTML
+- CSS
+- JavaScript
